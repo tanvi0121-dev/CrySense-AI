@@ -10,7 +10,21 @@
 An AI-powered baby monitoring application that detects **baby cries** and **baby facial emotions** using Deep Learning. The application is built with **Flutter** for the frontend and **FastAPI + TensorFlow** for the backend.
 
 ---
+## 🌟 About the Project
 
+CrySense AI is an AI-powered baby monitoring application designed to assist parents and caregivers by analyzing baby cries and facial expressions in real time.
+
+The application combines **Artificial Intelligence**, **Machine Learning**, and **Computer Vision** to identify different baby emotions and cry patterns, helping caregivers understand a baby's needs more effectively.
+
+This project was developed as an academic project to demonstrate the practical application of AI technologies in healthcare and childcare.
+
+### 🎯 Objectives
+
+- Detect baby cries using Deep Learning
+- Analyze baby facial emotions using Computer Vision
+- Provide instant AI-based predictions
+- Maintain baby profiles securely
+- Offer a modern and user-friendly mobile application
 ## ✨ Features
 
 - 🎤 Baby Cry Detection
