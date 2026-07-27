@@ -1,5 +1,12 @@
 # 👶 CrySense AI
 
+![Flutter](https://img.shields.io/badge/Flutter-3.x-blue?logo=flutter)
+![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart)
+![Python](https://img.shields.io/badge/Python-3.x-yellow?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-DeepLearning-FF6F00?logo=tensorflow)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)
+![License](https://img.shields.io/badge/License-Educational-green)
 An AI-powered baby monitoring application that detects **baby cries** and **baby facial emotions** using Deep Learning. The application is built with **Flutter** for the frontend and **FastAPI + TensorFlow** for the backend.
 
 ---
