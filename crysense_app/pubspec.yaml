@@ -1,0 +1,55 @@
+name: crysense_app
+description: CrySense AI
+publish_to: none
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.4
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  intl: ^0.20.2
+
+  percent_indicator: ^4.2.3   # 👈 added this line
+
+  # Audio
+  record: ^6.1.2
+  audioplayers: ^6.5.1
+
+  # Image / Video
+  camera: ^0.10.5+5
+  video_player: ^2.8.2
+
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/cry_logo.png
+    - assets/images/onboard1.png
+    - assets/images/onboard2.png
+    - assets/images/onboard3.png
+
+    - assets/sounds/draw.mp3
+    - assets/sounds/erase.mp3
+    - assets/sounds/pop.mp3
+    - assets/sounds/reset.mp3
+    - assets/sounds/rain_light.mp3
+    - assets/sounds/rain_deep.mp3
+    - assets/sounds/rain_wind.mp3
+
+flutter_icons:
+  android: true
+  image_path: "assets/images/cry_logo.png"
